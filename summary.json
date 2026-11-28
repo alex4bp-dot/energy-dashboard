@@ -1,0 +1,117 @@
+{
+  "updated_at": "2026-11-28T16:21:49Z",
+  "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
+  "yesterday_octopus_settled": {
+    "date": "2026-11-27",
+    "import_kwh": 55.853,
+    "import_cost_gbp": 9.49,
+    "export_kwh": 5.124,
+    "export_credit_gbp": 1.55,
+    "net_cost_gbp": 7.94
+  },
+  "recent_settled_days_vs_last_year": [
+    {
+      "date": "2026-11-20",
+      "elec_net_gbp": 8.42,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.36,
+      "total_net_gbp": 8.42,
+      "avg_outside_temp_c": 6.2,
+      "same_day_last_year_net_gbp": 14.98,
+      "same_day_last_year_temp_c": 0.4,
+      "yoy_diff_gbp": -6.56
+    },
+    {
+      "date": "2026-11-21",
+      "elec_net_gbp": 9.84,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 3.32,
+      "total_net_gbp": 9.84,
+      "avg_outside_temp_c": 6.0,
+      "same_day_last_year_net_gbp": 13.5,
+      "same_day_last_year_temp_c": 0.8,
+      "yoy_diff_gbp": -3.66
+    },
+    {
+      "date": "2026-11-22",
+      "elec_net_gbp": 11.56,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 1.88,
+      "total_net_gbp": 11.56,
+      "avg_outside_temp_c": 5.5,
+      "same_day_last_year_net_gbp": 21.52,
+      "same_day_last_year_temp_c": 5.2,
+      "yoy_diff_gbp": -9.96
+    },
+    {
+      "date": "2026-11-23",
+      "elec_net_gbp": 17.38,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 1.78,
+      "total_net_gbp": 17.38,
+      "avg_outside_temp_c": 2.3,
+      "same_day_last_year_net_gbp": 11.25,
+      "same_day_last_year_temp_c": 7.2,
+      "yoy_diff_gbp": 6.13
+    },
+    {
+      "date": "2026-11-24",
+      "elec_net_gbp": 8.34,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.79,
+      "total_net_gbp": 8.34,
+      "avg_outside_temp_c": 5.0,
+      "same_day_last_year_net_gbp": 15.12,
+      "same_day_last_year_temp_c": 5.3,
+      "yoy_diff_gbp": -6.78
+    },
+    {
+      "date": "2026-11-25",
+      "elec_net_gbp": 6.99,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.81,
+      "total_net_gbp": 6.99,
+      "avg_outside_temp_c": 3.9,
+      "same_day_last_year_net_gbp": 12.87,
+      "same_day_last_year_temp_c": 4.0,
+      "yoy_diff_gbp": -5.88
+    },
+    {
+      "date": "2026-11-26",
+      "elec_net_gbp": 7.93,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 1.55,
+      "total_net_gbp": 7.93,
+      "avg_outside_temp_c": 3.5,
+      "same_day_last_year_net_gbp": 14.99,
+      "same_day_last_year_temp_c": 3.3,
+      "yoy_diff_gbp": -7.06
+    }
+  ],
+  "yoy_summary": {
+    "cur_month_name": "Nov",
+    "cur_2026_per_day": 10.54,
+    "cur_2025_per_day": 9.3,
+    "cur_2026_days": 26,
+    "ytd_2026_gbp": 665.45,
+    "ytd_2025_gbp": 959.28,
+    "ytd_2026_per_day": 2.02,
+    "ytd_2025_per_day": 2.87,
+    "rolling_12m_gbp": 939.13,
+    "rolling_12m_per_day": 2.6,
+    "full_2025_gbp": 1232.96,
+    "full_2025_per_day": 3.38
+  },
+  "live_snapshot": {
+    "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
+    "battery_soc_pct": 96.0,
+    "import_rate_p_kwh": 43.7,
+    "export_rate_p_kwh": 30.6,
+    "today_solar_kwh": 0.9,
+    "today_import_kwh": 45.11,
+    "today_export_kwh": 0.12,
+    "outdoor_temp_c": 9.7,
+    "room_temp_c": 20.0,
+    "water_pressure_bar": 1.1
+  }
+}
