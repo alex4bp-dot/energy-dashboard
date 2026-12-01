@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:15:00Z",
+  "updated_at": "2026-12-01T04:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-11-30",
@@ -26,14 +26,14 @@
   },
   "live_snapshot": {
     "mode": "Cosy Morning Charge (04:00-07:00 @ 14.3p)",
-    "battery_soc_pct": 44.8,
+    "battery_soc_pct": 51.2,
     "import_rate_p_kwh": 14.3,
     "export_rate_p_kwh": 4.8,
     "today_solar_kwh": 0.0,
-    "today_import_kwh": 0.49,
+    "today_import_kwh": 1.99,
     "today_export_kwh": 0.0,
-    "outdoor_temp_c": 10.9,
+    "outdoor_temp_c": 11.0,
     "room_temp_c": 19.1,
-    "water_pressure_bar": 0.8
+    "water_pressure_bar": 0.9
   }
 }
