@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:15:00Z",
+  "updated_at": "2026-12-02T06:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-01",
@@ -9,28 +9,40 @@
     "export_credit_gbp": 3.64,
     "net_cost_gbp": 2.95
   },
-  "recent_settled_days_vs_last_year": [],
+  "recent_settled_days_vs_last_year": [
+    {
+      "date": "2026-12-01",
+      "elec_net_gbp": 0.52,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 0.0,
+      "total_net_gbp": 0.52,
+      "avg_outside_temp_c": 11.3,
+      "same_day_last_year_net_gbp": 15.44,
+      "same_day_last_year_temp_c": 9.7,
+      "yoy_diff_gbp": -14.92
+    }
+  ],
   "yoy_summary": {
     "cur_month_name": "Dec",
-    "cur_2026_per_day": null,
+    "cur_2026_per_day": 0.52,
     "cur_2025_per_day": 8.83,
-    "cur_2026_days": 0,
-    "ytd_2026_gbp": 691.76,
+    "cur_2026_days": 1,
+    "ytd_2026_gbp": 692.28,
     "ytd_2025_gbp": 1232.96,
     "ytd_2026_per_day": 2.07,
     "ytd_2025_per_day": 3.38,
-    "rolling_12m_gbp": 965.44,
-    "rolling_12m_per_day": 2.65,
+    "rolling_12m_gbp": 692.28,
+    "rolling_12m_per_day": 2.07,
     "full_2025_gbp": 1232.96,
     "full_2025_per_day": 3.38
   },
   "live_snapshot": {
     "mode": "Cosy Morning Charge (04:00-07:00 @ 14.3p)",
-    "battery_soc_pct": 89.2,
+    "battery_soc_pct": 94.8,
     "import_rate_p_kwh": 14.3,
     "export_rate_p_kwh": 11.2,
     "today_solar_kwh": 0.0,
-    "today_import_kwh": 13.94,
+    "today_import_kwh": 15.23,
     "today_export_kwh": 0.0,
     "outdoor_temp_c": 12.7,
     "room_temp_c": 19.6,
