@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:45:00Z",
+  "updated_at": "2026-12-03T18:00:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-02",
@@ -37,15 +37,15 @@
     "full_2025_per_day": 3.38
   },
   "live_snapshot": {
-    "mode": "Octoplus Saving Session Active",
-    "battery_soc_pct": 10.0,
+    "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
+    "battery_soc_pct": 9.6,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 1.2,
-    "today_import_kwh": 36.96,
+    "today_import_kwh": 37.45,
     "today_export_kwh": 11.2,
-    "outdoor_temp_c": 10.3,
+    "outdoor_temp_c": 10.4,
     "room_temp_c": 20.7,
-    "water_pressure_bar": 1.4
+    "water_pressure_bar": 1.3
   }
 }
