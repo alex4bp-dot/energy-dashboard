@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T21:00:00Z",
+  "updated_at": "2026-12-04T21:15:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-03",
     "import_kwh": 53.465,
     "import_cost_gbp": 9.48,
-    "export_kwh": 9.672,
-    "export_credit_gbp": 2.95,
-    "net_cost_gbp": 6.53
+    "export_kwh": 11.478,
+    "export_credit_gbp": 2.1,
+    "net_cost_gbp": 7.38
   },
   "recent_settled_days_vs_last_year": [
     {
@@ -49,7 +49,7 @@
   },
   "live_snapshot": {
     "mode": "Normal Self-Consumption",
-    "battery_soc_pct": 12.4,
+    "battery_soc_pct": 12.0,
     "import_rate_p_kwh": 29.1,
     "export_rate_p_kwh": 11.2,
     "today_solar_kwh": 1.9,
