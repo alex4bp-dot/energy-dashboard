@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:15:00Z",
+  "updated_at": "2026-12-13T18:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-12",
@@ -10,17 +10,6 @@
     "net_cost_gbp": 10.75
   },
   "recent_settled_days_vs_last_year": [
-    {
-      "date": "2026-12-05",
-      "elec_net_gbp": 5.18,
-      "gas_gbp": 0.0,
-      "elec_export_credit_gbp": 2.57,
-      "total_net_gbp": 5.18,
-      "avg_outside_temp_c": 8.8,
-      "same_day_last_year_net_gbp": 17.07,
-      "same_day_last_year_temp_c": 5.0,
-      "yoy_diff_gbp": -11.89
-    },
     {
       "date": "2026-12-06",
       "elec_net_gbp": 6.32,
@@ -86,16 +75,27 @@
       "same_day_last_year_net_gbp": 3.84,
       "same_day_last_year_temp_c": 8.9,
       "yoy_diff_gbp": 4.42
+    },
+    {
+      "date": "2026-12-12",
+      "elec_net_gbp": 10.75,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.19,
+      "total_net_gbp": 10.75,
+      "avg_outside_temp_c": 5.0,
+      "same_day_last_year_net_gbp": 6.72,
+      "same_day_last_year_temp_c": 9.1,
+      "yoy_diff_gbp": 4.03
     }
   ],
   "yoy_summary": {
     "cur_month_name": "Dec",
-    "cur_2026_per_day": 5.88,
+    "cur_2026_per_day": 6.28,
     "cur_2025_per_day": 8.83,
-    "cur_2026_days": 11,
-    "ytd_2026_gbp": 756.42,
+    "cur_2026_days": 12,
+    "ytd_2026_gbp": 767.18,
     "ytd_2025_gbp": 1232.96,
-    "ytd_2026_per_day": 2.19,
+    "ytd_2026_per_day": 2.22,
     "ytd_2025_per_day": 3.38,
     "rolling_12m_gbp": 965.44,
     "rolling_12m_per_day": 2.65,
@@ -104,12 +104,12 @@
   },
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 46.4,
+    "battery_soc_pct": 41.2,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 2.7,
     "today_import_kwh": 41.02,
-    "today_export_kwh": 5.36,
+    "today_export_kwh": 5.83,
     "outdoor_temp_c": 7.1,
     "room_temp_c": 21.4,
     "water_pressure_bar": 1.3
