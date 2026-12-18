@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:30:00Z",
+  "updated_at": "2026-12-18T16:41:45Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-17",
@@ -102,16 +102,117 @@
     "full_2025_gbp": 1232.96,
     "full_2025_per_day": 3.38
   },
+  "last_7_days_performance": [
+    {
+      "date": "2026-12-12",
+      "import_kwh": 73.0,
+      "cheap_pct": 78.0,
+      "peak_kwh": 2.53,
+      "export_kwh": 7.2,
+      "soc_min_pct": 9.0,
+      "soc_max_pct": 79.0,
+      "dhw_min_c": 17.5,
+      "dhw_max_c": 51.5,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.4
+    },
+    {
+      "date": "2026-12-13",
+      "import_kwh": 57.1,
+      "cheap_pct": 87.2,
+      "peak_kwh": 1.35,
+      "export_kwh": 6.9,
+      "soc_min_pct": 10.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 36.0,
+      "dhw_max_c": 51.0,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.4
+    },
+    {
+      "date": "2026-12-14",
+      "import_kwh": 53.3,
+      "cheap_pct": 92.9,
+      "peak_kwh": 0.48,
+      "export_kwh": 10.5,
+      "soc_min_pct": 10.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 28.0,
+      "dhw_max_c": 51.5,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.5
+    },
+    {
+      "date": "2026-12-15",
+      "import_kwh": 48.2,
+      "cheap_pct": 90.0,
+      "peak_kwh": 0.59,
+      "export_kwh": 10.2,
+      "soc_min_pct": 10.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 33.0,
+      "dhw_max_c": 51.5,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.4
+    },
+    {
+      "date": "2026-12-16",
+      "import_kwh": 50.6,
+      "cheap_pct": 89.3,
+      "peak_kwh": 0.85,
+      "export_kwh": 9.1,
+      "soc_min_pct": 10.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 30.0,
+      "dhw_max_c": 51.5,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.5
+    },
+    {
+      "date": "2026-12-17",
+      "import_kwh": 61.8,
+      "cheap_pct": 89.0,
+      "peak_kwh": 0.81,
+      "export_kwh": 8.7,
+      "soc_min_pct": 10.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 36.0,
+      "dhw_max_c": 51.0,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.4
+    },
+    {
+      "date": "2026-12-18",
+      "import_kwh": 37.5,
+      "cheap_pct": 93.8,
+      "peak_kwh": 0.57,
+      "export_kwh": 0.9,
+      "soc_min_pct": 34.0,
+      "soc_max_pct": 100.0,
+      "dhw_min_c": 12.5,
+      "dhw_max_c": 54.0,
+      "pressure_min_bar": 1.0,
+      "pressure_max_bar": 1.4
+    }
+  ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 92.4,
+    "battery_soc_pct": 87.2,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 4.5,
     "today_import_kwh": 37.54,
     "today_export_kwh": 0.89,
-    "outdoor_temp_c": 9.0,
-    "room_temp_c": 21.2,
-    "water_pressure_bar": 1.4
+    "outdoor_temp_c": 8.7,
+    "room_temp_c": 21.1,
+    "heating_target_c": 20.0,
+    "dhw_tank_temp_c": 54.0,
+    "dhw_target_temp_c": 54.0,
+    "dhw_mode": "Off",
+    "dhw_boost_active": false,
+    "cop_heatpump": 5.2,
+    "water_pressure_bar": 1.3,
+    "axle_event_active": false,
+    "axle_event_start": null
   }
 }
