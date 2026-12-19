@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:15:00Z",
+  "updated_at": "2026-12-19T18:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-18",
@@ -10,17 +10,6 @@
     "net_cost_gbp": 6.82
   },
   "recent_settled_days_vs_last_year": [
-    {
-      "date": "2026-12-11",
-      "elec_net_gbp": 8.26,
-      "gas_gbp": 0.0,
-      "elec_export_credit_gbp": 2.11,
-      "total_net_gbp": 8.26,
-      "avg_outside_temp_c": 4.9,
-      "same_day_last_year_net_gbp": 3.84,
-      "same_day_last_year_temp_c": 9.1,
-      "yoy_diff_gbp": 4.42
-    },
     {
       "date": "2026-12-12",
       "elec_net_gbp": 10.75,
@@ -86,16 +75,27 @@
       "same_day_last_year_net_gbp": 8.82,
       "same_day_last_year_temp_c": 5.7,
       "yoy_diff_gbp": -1.52
+    },
+    {
+      "date": "2026-12-18",
+      "elec_net_gbp": 6.82,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.16,
+      "total_net_gbp": 6.82,
+      "avg_outside_temp_c": 8.7,
+      "same_day_last_year_net_gbp": 6.49,
+      "same_day_last_year_temp_c": 10.7,
+      "yoy_diff_gbp": 0.33
     }
   ],
   "yoy_summary": {
     "cur_month_name": "Dec",
-    "cur_2026_per_day": 6.21,
+    "cur_2026_per_day": 6.24,
     "cur_2025_per_day": 8.83,
-    "cur_2026_days": 17,
-    "ytd_2026_gbp": 797.26,
+    "cur_2026_days": 18,
+    "ytd_2026_gbp": 804.08,
     "ytd_2025_gbp": 1232.96,
-    "ytd_2026_per_day": 2.27,
+    "ytd_2026_per_day": 2.28,
     "ytd_2025_per_day": 3.38,
     "rolling_12m_gbp": 965.44,
     "rolling_12m_per_day": 2.65,
@@ -186,7 +186,7 @@
       "import_kwh": 44.7,
       "cheap_pct": 92.1,
       "peak_kwh": 1.0,
-      "export_kwh": 4.6,
+      "export_kwh": 5.1,
       "soc_min_pct": 27.0,
       "soc_max_pct": 100.0,
       "dhw_min_c": 38.5,
@@ -197,12 +197,12 @@
   ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 46.8,
+    "battery_soc_pct": 41.2,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 7.5,
     "today_import_kwh": 44.69,
-    "today_export_kwh": 4.57,
+    "today_export_kwh": 5.1,
     "outdoor_temp_c": 7.7,
     "room_temp_c": 21.8,
     "heating_target_c": 20.0,
