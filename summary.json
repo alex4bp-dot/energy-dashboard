@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T23:45:00Z",
+  "updated_at": "2026-12-22T00:00:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "import_kwh": 60.641,
     "import_cost_gbp": 9.64,
     "export_kwh": 8.755,
@@ -104,19 +104,6 @@
   },
   "last_7_days_performance": [
     {
-      "date": "2026-12-15",
-      "import_kwh": 48.2,
-      "cheap_pct": 90.0,
-      "peak_kwh": 0.59,
-      "export_kwh": 10.2,
-      "soc_min_pct": 10.0,
-      "soc_max_pct": 100.0,
-      "dhw_min_c": 33.0,
-      "dhw_max_c": 51.5,
-      "pressure_min_bar": 1.0,
-      "pressure_max_bar": 1.4
-    },
-    {
       "date": "2026-12-16",
       "import_kwh": 50.6,
       "cheap_pct": 89.3,
@@ -183,16 +170,29 @@
     },
     {
       "date": "2026-12-21",
-      "import_kwh": 61.3,
-      "cheap_pct": 85.4,
+      "import_kwh": 62.8,
+      "cheap_pct": 85.7,
       "peak_kwh": 0.68,
       "export_kwh": 7.2,
       "soc_min_pct": 10.0,
       "soc_max_pct": 98.0,
       "dhw_min_c": 27.5,
       "dhw_max_c": 54.0,
-      "pressure_min_bar": 1.0,
+      "pressure_min_bar": 0.7,
       "pressure_max_bar": 1.5
+    },
+    {
+      "date": "2026-12-22",
+      "import_kwh": 0.0,
+      "cheap_pct": 0.0,
+      "peak_kwh": 0.0,
+      "export_kwh": 0.0,
+      "soc_min_pct": null,
+      "soc_max_pct": null,
+      "dhw_min_c": null,
+      "dhw_max_c": null,
+      "pressure_min_bar": null,
+      "pressure_max_bar": null
     }
   ],
   "live_snapshot": {
@@ -201,17 +201,17 @@
     "import_rate_p_kwh": 14.3,
     "export_rate_p_kwh": 11.2,
     "today_solar_kwh": 1.9,
-    "today_import_kwh": 61.28,
+    "today_import_kwh": 62.76,
     "today_export_kwh": 7.25,
     "outdoor_temp_c": 7.3,
     "room_temp_c": 20.6,
     "heating_target_c": 17.0,
-    "dhw_tank_temp_c": 42.5,
+    "dhw_tank_temp_c": 42.0,
     "dhw_target_temp_c": 54.0,
     "dhw_mode": "Time Controlled",
     "dhw_boost_active": false,
     "cop_heatpump": 5.2,
-    "water_pressure_bar": 1.2,
+    "water_pressure_bar": 0.7,
     "axle_event_active": false,
     "axle_event_start": null
   }
