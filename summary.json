@@ -1,26 +1,15 @@
 {
-  "updated_at": "2026-12-24T18:15:00Z",
+  "updated_at": "2026-12-24T18:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-23",
-    "import_kwh": 45.458,
-    "import_cost_gbp": 7.88,
+    "import_kwh": 47.921,
+    "import_cost_gbp": 7.84,
     "export_kwh": 8.191,
     "export_credit_gbp": 2.49,
-    "net_cost_gbp": 5.39
+    "net_cost_gbp": 5.35
   },
   "recent_settled_days_vs_last_year": [
-    {
-      "date": "2026-12-16",
-      "elec_net_gbp": 5.49,
-      "gas_gbp": 0.0,
-      "elec_export_credit_gbp": 2.78,
-      "total_net_gbp": 5.49,
-      "avg_outside_temp_c": 10.0,
-      "same_day_last_year_net_gbp": 8.31,
-      "same_day_last_year_temp_c": 8.7,
-      "yoy_diff_gbp": -2.82
-    },
     {
       "date": "2026-12-17",
       "elec_net_gbp": 7.3,
@@ -86,16 +75,27 @@
       "same_day_last_year_net_gbp": 6.52,
       "same_day_last_year_temp_c": 9.5,
       "yoy_diff_gbp": -0.62
+    },
+    {
+      "date": "2026-12-23",
+      "elec_net_gbp": 5.35,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 2.49,
+      "total_net_gbp": 5.35,
+      "avg_outside_temp_c": 9.5,
+      "same_day_last_year_net_gbp": 8.21,
+      "same_day_last_year_temp_c": 6.6,
+      "yoy_diff_gbp": -2.86
     }
   ],
   "yoy_summary": {
     "cur_month_name": "Dec",
-    "cur_2026_per_day": 6.4,
+    "cur_2026_per_day": 6.35,
     "cur_2025_per_day": 8.83,
-    "cur_2026_days": 22,
-    "ytd_2026_gbp": 832.49,
+    "cur_2026_days": 23,
+    "ytd_2026_gbp": 837.83,
     "ytd_2025_gbp": 1232.96,
-    "ytd_2026_per_day": 2.34,
+    "ytd_2026_per_day": 2.35,
     "ytd_2025_per_day": 3.38,
     "rolling_12m_gbp": 965.44,
     "rolling_12m_per_day": 2.65,
@@ -186,7 +186,7 @@
       "import_kwh": 42.8,
       "cheap_pct": 97.7,
       "peak_kwh": 0.36,
-      "export_kwh": 6.7,
+      "export_kwh": 7.3,
       "soc_min_pct": 30.0,
       "soc_max_pct": 100.0,
       "dhw_min_c": 39.5,
@@ -197,12 +197,12 @@
   ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 45.2,
+    "battery_soc_pct": 38.0,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 1.7,
     "today_import_kwh": 42.79,
-    "today_export_kwh": 6.71,
+    "today_export_kwh": 7.34,
     "outdoor_temp_c": 12.8,
     "room_temp_c": 20.4,
     "heating_target_c": 20.0,
