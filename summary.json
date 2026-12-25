@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:30:00Z",
+  "updated_at": "2026-12-25T17:45:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-24",
@@ -186,32 +186,32 @@
       "import_kwh": 45.4,
       "cheap_pct": 67.9,
       "peak_kwh": 1.26,
-      "export_kwh": 3.5,
+      "export_kwh": 4.2,
       "soc_min_pct": 38.0,
       "soc_max_pct": 100.0,
       "dhw_min_c": 15.5,
       "dhw_max_c": 54.5,
-      "pressure_min_bar": 0.9,
+      "pressure_min_bar": 0.6,
       "pressure_max_bar": 1.3
     }
   ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 65.2,
+    "battery_soc_pct": 58.8,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 2.0,
     "today_import_kwh": 45.43,
-    "today_export_kwh": 3.46,
+    "today_export_kwh": 4.15,
     "outdoor_temp_c": 12.3,
-    "room_temp_c": 21.7,
+    "room_temp_c": 21.6,
     "heating_target_c": 20.0,
-    "dhw_tank_temp_c": 53.5,
+    "dhw_tank_temp_c": 53.0,
     "dhw_target_temp_c": 54.0,
     "dhw_mode": "Off",
     "dhw_boost_active": false,
     "cop_heatpump": 5.2,
-    "water_pressure_bar": 1.0,
+    "water_pressure_bar": 0.6,
     "axle_event_active": false,
     "axle_event_start": null
   }
