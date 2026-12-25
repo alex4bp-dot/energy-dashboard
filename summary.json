@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:45:00Z",
+  "updated_at": "2026-12-25T10:00:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-24",
@@ -189,29 +189,29 @@
       "export_kwh": 0.0,
       "soc_min_pct": 38.0,
       "soc_max_pct": 99.0,
-      "dhw_min_c": 50.0,
+      "dhw_min_c": 15.5,
       "dhw_max_c": 53.5,
       "pressure_min_bar": 0.9,
       "pressure_max_bar": 1.3
     }
   ],
   "live_snapshot": {
-    "mode": "Normal Self-Consumption",
-    "battery_soc_pct": 78.4,
+    "mode": "Octoplus Free Happy Hour (Max Charge & Heat)",
+    "battery_soc_pct": 75.2,
     "import_rate_p_kwh": 29.1,
     "export_rate_p_kwh": 11.2,
     "today_solar_kwh": 0.2,
     "today_import_kwh": 18.24,
     "today_export_kwh": 0.01,
-    "outdoor_temp_c": 11.7,
-    "room_temp_c": 20.4,
+    "outdoor_temp_c": 12.0,
+    "room_temp_c": 20.5,
     "heating_target_c": 20.0,
-    "dhw_tank_temp_c": 50.0,
+    "dhw_tank_temp_c": 15.5,
     "dhw_target_temp_c": 54.0,
-    "dhw_mode": "Time Controlled",
-    "dhw_boost_active": false,
+    "dhw_mode": "Cylinder Boost",
+    "dhw_boost_active": true,
     "cop_heatpump": 5.2,
-    "water_pressure_bar": 1.1,
+    "water_pressure_bar": 1.0,
     "axle_event_active": false,
     "axle_event_start": null
   }
