@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:45:00Z",
+  "updated_at": "2026-12-26T19:00:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-25",
@@ -186,8 +186,8 @@
       "import_kwh": 36.7,
       "cheap_pct": 98.3,
       "peak_kwh": 0.14,
-      "export_kwh": 7.2,
-      "soc_min_pct": 29.0,
+      "export_kwh": 7.8,
+      "soc_min_pct": 20.0,
       "soc_max_pct": 100.0,
       "dhw_min_c": 43.5,
       "dhw_max_c": 54.0,
@@ -197,12 +197,12 @@
   ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 28.8,
+    "battery_soc_pct": 20.4,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 1.4,
     "today_import_kwh": 36.68,
-    "today_export_kwh": 7.21,
+    "today_export_kwh": 7.76,
     "outdoor_temp_c": 7.0,
     "room_temp_c": 21.1,
     "heating_target_c": 20.0,
