@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T23:45:00Z",
+  "updated_at": "2026-12-28T00:00:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "import_kwh": 52.217,
     "import_cost_gbp": 8.61,
     "export_kwh": 8.609,
@@ -104,19 +104,6 @@
   },
   "last_7_days_performance": [
     {
-      "date": "2026-12-21",
-      "import_kwh": 62.8,
-      "cheap_pct": 85.7,
-      "peak_kwh": 0.68,
-      "export_kwh": 7.2,
-      "soc_min_pct": 10.0,
-      "soc_max_pct": 98.0,
-      "dhw_min_c": 27.5,
-      "dhw_max_c": 54.0,
-      "pressure_min_bar": 0.7,
-      "pressure_max_bar": 1.5
-    },
-    {
       "date": "2026-12-22",
       "import_kwh": 44.9,
       "cheap_pct": 86.4,
@@ -183,8 +170,8 @@
     },
     {
       "date": "2026-12-27",
-      "import_kwh": 49.7,
-      "cheap_pct": 92.4,
+      "import_kwh": 50.9,
+      "cheap_pct": 92.5,
       "peak_kwh": 0.1,
       "export_kwh": 8.8,
       "soc_min_pct": 10.0,
@@ -193,6 +180,19 @@
       "dhw_max_c": 54.0,
       "pressure_min_bar": 0.6,
       "pressure_max_bar": 1.5
+    },
+    {
+      "date": "2026-12-28",
+      "import_kwh": 0.0,
+      "cheap_pct": 0.0,
+      "peak_kwh": 0.0,
+      "export_kwh": 0.0,
+      "soc_min_pct": null,
+      "soc_max_pct": null,
+      "dhw_min_c": null,
+      "dhw_max_c": null,
+      "pressure_min_bar": null,
+      "pressure_max_bar": null
     }
   ],
   "live_snapshot": {
@@ -201,7 +201,7 @@
     "import_rate_p_kwh": 14.3,
     "export_rate_p_kwh": 11.2,
     "today_solar_kwh": 10.9,
-    "today_import_kwh": 49.71,
+    "today_import_kwh": 50.85,
     "today_export_kwh": 8.85,
     "outdoor_temp_c": 11.1,
     "room_temp_c": 20.4,
