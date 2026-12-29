@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:15:00Z",
+  "updated_at": "2026-12-29T18:30:00Z",
   "note": "All costs include standing charges and VAT, minus export credits. Excludes Axle VPP \u00a31/kWh payouts.",
   "yesterday_octopus_settled": {
     "date": "2026-12-28",
@@ -10,17 +10,6 @@
     "net_cost_gbp": 4.59
   },
   "recent_settled_days_vs_last_year": [
-    {
-      "date": "2026-12-21",
-      "elec_net_gbp": 8.32,
-      "gas_gbp": 0.0,
-      "elec_export_credit_gbp": 2.22,
-      "total_net_gbp": 8.32,
-      "avg_outside_temp_c": 6.9,
-      "same_day_last_year_net_gbp": 9.99,
-      "same_day_last_year_temp_c": 8.8,
-      "yoy_diff_gbp": -1.67
-    },
     {
       "date": "2026-12-22",
       "elec_net_gbp": 5.9,
@@ -86,16 +75,27 @@
       "same_day_last_year_net_gbp": 7.32,
       "same_day_last_year_temp_c": 4.6,
       "yoy_diff_gbp": -1.67
+    },
+    {
+      "date": "2026-12-28",
+      "elec_net_gbp": 7.3,
+      "gas_gbp": 0.0,
+      "elec_export_credit_gbp": 0.0,
+      "total_net_gbp": 7.3,
+      "avg_outside_temp_c": 8.9,
+      "same_day_last_year_net_gbp": 8.51,
+      "same_day_last_year_temp_c": 6.0,
+      "yoy_diff_gbp": -1.21
     }
   ],
   "yoy_summary": {
     "cur_month_name": "Dec",
-    "cur_2026_per_day": 6.42,
+    "cur_2026_per_day": 6.45,
     "cur_2025_per_day": 8.83,
-    "cur_2026_days": 27,
-    "ytd_2026_gbp": 865.11,
+    "cur_2026_days": 28,
+    "ytd_2026_gbp": 872.41,
     "ytd_2025_gbp": 1232.96,
-    "ytd_2026_per_day": 2.4,
+    "ytd_2026_per_day": 2.41,
     "ytd_2025_per_day": 3.38,
     "rolling_12m_gbp": 965.44,
     "rolling_12m_per_day": 2.65,
@@ -197,7 +197,7 @@
   ],
   "live_snapshot": {
     "mode": "Peak 4-7pm Self-Consumption (Avoiding 43.7p)",
-    "battery_soc_pct": 88.8,
+    "battery_soc_pct": 86.8,
     "import_rate_p_kwh": 43.7,
     "export_rate_p_kwh": 30.6,
     "today_solar_kwh": 3.9,
